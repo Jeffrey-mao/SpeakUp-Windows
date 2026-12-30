@@ -1,42 +1,39 @@
 # SpeakUp for Windows
 
-**A local-first English speaking, interview and IELTS practice application.** Built as a personal product project by Jeffrey Mao, with AI-assisted development, testing and iterative product improvements.
+**A free, local-first English speaking, interview and IELTS practice trial for Windows.** Built as a personal product project by Jeffrey Mao, with AI-assisted development and real regression testing.
 
-## Try the Windows application
+## Download and install
 
-[Download the latest Windows trial installer](../../releases/latest) (Windows 10/11, 64-bit; approximately 94 MB).
+[Download the v27 Windows trial](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v27) (Windows 10/11, x64; approximately 94.6 MB).
 
-1. Download **SpeakUp-Setup-v26-Windows.exe** from the v26 release assets.
-2. Run the installer and follow the on-screen instructions. A separate Node.js installation is not required.
-3. Open SpeakUp from the desktop/start menu and try the lessons, vocabulary, mock interview and IELTS speaking practice.
-4. For live AI conversation, use the optional local-model setup wizard. Select a model appropriate for your PC and allow the free model download to complete. Basic exercises and included audio work without models. Download sizes and hardware requirements vary; allow several GB of free disk space and adequate RAM.
-
-The trial is free. Initial model downloads require internet access. Models run locally; the app is designed to keep personal learning records and recordings on the user's own device. The installer is unsigned; Windows may show a SmartScreen warning. Only use the official asset from this repository and verify its SHA-256 if needed. Do not disable your security software.
+1. Download **SpeakUp-Setup-v27-Windows.exe** from the official release assets and verify its SHA-256 below.
+2. Run the installer. A separate Node.js installation is not required. This trial installer is unsigned; Windows may show a SmartScreen warning. Do not disable security software.
+3. Open SpeakUp from its normal shortcut and practise immediately, without downloading AI models.
+4. For free, local live AI conversation, open the optional model setup wizard. Confirm only the downloads suitable for your computer. The 1.5B option is intended for limited-memory hardware, while 4B and 9B need more memory and disk space. The model wizard displays exact choices, sizes and licences, and does not start downloads before consent. Initial downloads require internet access. No cloud API purchase is required.
 
 ## What to explore
 
-- English speaking, interview and IELTS Part 1, 2 and 3 practice
-- 90 lessons, 450 questions, 12 IELTS practice sets, an offline audio library, and a categorized vocabulary notebook
-- Recording, playback and feedback workflows
-- Local AI conversation using speech recognition, language models and text-to-speech when the optional models are configured
-- Windows installer with upgrade and rollback workflows
+- 150 lessons / 750 questions (50 daily scenarios, 100 interview roles), including 60 new text-first professional interview lessons. Those new lessons do not yet have prerecorded question/model-answer audio.
+- 3,842 professional glossary entries in 14 categories, bilingual definitions and visibly labelled IPA source quality (direct dictionary, assembled or approximate).
+- Chinese/English interface switch; the original practice content stays unchanged.
+- 12 IELTS mock sets, 1,239 bundled practice audio clips, seven legally attributed real-source listening samples, contextual recording and review inside existing practice modes.
+- Optional fully local ASR, language model and voice synthesis. Learning records/recordings are designed to remain on the device and can be protected with local encrypted storage.
+- Native installation, supported upgrade/rollback and version-scoped normal shutdown.
 
-IELTS feedback is for practice, not an official assessment or guaranteed band score.
+IELTS feedback is practice guidance, not an official assessment or guaranteed band score. Synthetic speech is labelled, not a real-person clone; the real-source CC BY 4.0, public-domain and CC0 recordings retain individual attribution and licences, as documented in the distribution.
 
-## Engineering and iteration
+## Testing and limitations
 
-SpeakUp is an AI-assisted software product project. I define requirements, prioritize fixes, direct implementation and review real test results. The Windows v26 release candidate passed 271 automated personal-edition checks and 273 distribution-edition checks, with 43 and 9 additional real Chrome workflow checks respectively. Installation, upgrade and rollback were tested on the development PC. Fresh model downloads on another physical device and compatibility with every microphone/PC are not guaranteed.
+The v27 development-PC installer was verified with 1,328 actual payload/runtime SHA checks, fresh installation, repeated launch, upgrade, rollback, long-path preflight failure, synthetic record preservation, real Chrome workflows, full-capacity encryption and actual local speech/model tests. A separate personal-source regression suite passed 274 checks with 1 platform-specific skip, not a claim of exhaustive distribution coverage. The final wizard was exercised with simulated 4/7/16 GiB hardware and no unapproved download. Fresh multi-gigabyte downloads on another physical computer, all microphones, and absolute real-time response speed remain unverified. See the [v27 release notes](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v27) for detailed limits.
 
-The project demonstrates local-first software, asynchronous audio workflows, model setup, privacy-conscious design, accessibility and regression testing. It remains under active development.
+This independent public repository contains the trial distribution and documentation only. Private development history, personal learning records/recordings, credentials, private-only source media and optional model weights are not distributed. Third-party licences are separate; no blanket re-licensing is asserted.
 
-This independent public repository contains the trial distribution and documentation only. My private development history, personal recordings, credentials and learning records are not included.
+## Verify download and rollback
 
-## Verify download
+File: `SpeakUp-Setup-v27-Windows.exe`  
+Size: **94,554,624 bytes**  
+SHA-256: `9FA62ED73D75D441BE075CE227E837438AAF96D7A30D879C683A762A39602A8B`
 
-File: SpeakUp-Setup-v26-Windows.exe  
-Size: 93,654,016 bytes  
-SHA-256: 9C5EEA1774E98F3E1F2A48E6BD5E4BE3143EAB8C90F49E8F91A25AFC14BE8E8C
+In PowerShell: `Get-FileHash .\SpeakUp-Setup-v27-Windows.exe -Algorithm SHA256`
 
-In PowerShell: `Get-FileHash .\SpeakUp-Setup-v26-Windows.exe -Algorithm SHA256`
-
-Build: v26.
+[Previous Windows v26 release](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v26) remains available for rollback. The local installer supports reverting an installed previous version without deleting learning records.
