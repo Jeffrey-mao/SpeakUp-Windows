@@ -4,36 +4,34 @@
 
 ## Download and install
 
-[Download the v27 Windows trial](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v27) (Windows 10/11, x64; approximately 94.6 MB).
+[Download the v29 Windows trial](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v29) (Windows 10/11 x64; approximately 95.5 MB).
 
-1. Download **SpeakUp-Setup-v27-Windows.exe** from the official release assets and verify its SHA-256 below.
-2. Run the installer. A separate Node.js installation is not required. This trial installer is unsigned; Windows may show a SmartScreen warning. Do not disable security software.
+1. Download **SpeakUp-Setup-v29-Windows.exe** from the official release and verify its SHA-256 below.
+2. Run the installer. A separate Node.js installation is not required. The trial installer is unsigned; Windows may show a SmartScreen warning. Do not disable security software.
 3. Open SpeakUp from its normal shortcut and practise immediately, without downloading AI models.
-4. For free, local live AI conversation, open the optional model setup wizard. Confirm only the downloads suitable for your computer. The 1.5B option is intended for limited-memory hardware, while 4B and 9B need more memory and disk space. The model wizard displays exact choices, sizes and licences, and does not start downloads before consent. Initial downloads require internet access. No cloud API purchase is required.
+4. For optional free, local speech recognition, AI conversation and voice synthesis, open the model setup wizard. Confirm only the downloads appropriate for your computer. The 1.5B choice is intended for limited-memory hardware; 4B and 9B require more memory/storage. The wizard shows size and licence information and does not download models before consent. Initial model downloads need internet access. No paid cloud API is required.
 
 ## What to explore
 
-- 150 lessons / 750 questions (50 daily scenarios, 100 interview roles), including 60 new text-first professional interview lessons. Those new lessons do not yet have prerecorded question/model-answer audio.
-- 3,842 professional glossary entries in 14 categories, bilingual definitions and visibly labelled IPA source quality (direct dictionary, assembled or approximate).
-- Chinese/English interface switch; the original practice content stays unchanged.
-- 12 IELTS mock sets, 1,239 bundled practice audio clips, seven legally attributed real-source listening samples, contextual recording and review inside existing practice modes.
-- Optional fully local ASR, language model and voice synthesis. Learning records/recordings are designed to remain on the device and can be protected with local encrypted storage.
-- Native installation, supported upgrade/rollback and version-scoped normal shutdown.
+- 150 lessons / 750 questions (50 everyday scenarios and 100 interview roles). The 300 professional-role questions include specific Chinese context and coaching, with 297 expanded model answers. Five of the 600 new-role question/answer audio sides are verified; the other 595 remain explicitly unavailable.
+- 3,842 bilingual glossary entries in 14 categories, with IPA and individual source-quality labels. Search, favourites, flashcards and review. IPA is not an authoritative pronunciation guarantee.
+- Chinese/English control-interface toggle, preserving original English learning content.
+- 12 IELTS mock sets; 1,244 bundled fixed practice audio clips and 12 authorised real-source listening references; in-page listening, shadowing and local recording review.
+- 36 original synthetic VoiceDesign clips; the public default synthetic p335 voice and human/source recordings are labelled separately. No real-person clone, official examiner or accent certification is claimed.
+- Optional local AI conversation, speech recognition and synthesis; learning-record storage and supported upgrade/rollback are designed to retain local records.
 
-IELTS feedback is practice guidance, not an official assessment or guaranteed band score. Synthetic speech is labelled, not a real-person clone; the real-source CC BY 4.0, public-domain and CC0 recordings retain individual attribution and licences, as documented in the distribution.
+## Verified development-PC tests
 
-## Testing and limitations
+The final distribution source passed 273/275 unit tests (2 platform-specific skips, no failures). The separate personal source passed 274/275 (1 platform skip). Real native and standalone browser checks passed for both editions; encrypted local legacy migration, stale-lock protection, offline unlock and preserved favourites/study-plan actions were exercised with synthetic test data. Native distribution fresh install, repeated launch, v27-to-v29 upgrade, rollback and re-upgrade passed, and all 1,338 embedded payload/runtime files were verified. The actual local 1.5B + Tiny Whisper + Cori pipeline was exercised with synthetic input; speech recognition may mishear words and no response-time guarantee is made. A first multi-gigabyte model download on a different physical PC, every microphone configuration and absolute response times are unverified. See the [release notes](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v29).
 
-The v27 development-PC installer was verified with 1,328 actual payload/runtime SHA checks, fresh installation, repeated launch, upgrade, rollback, long-path preflight failure, synthetic record preservation, real Chrome workflows, full-capacity encryption and actual local speech/model tests. A separate personal-source regression suite passed 274 checks with 1 platform-specific skip, not a claim of exhaustive distribution coverage. The final wizard was exercised with simulated 4/7/16 GiB hardware and no unapproved download. Fresh multi-gigabyte downloads on another physical computer, all microphones, and absolute real-time response speed remain unverified. See the [v27 release notes](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v27) for detailed limits.
-
-This independent public repository contains the trial distribution and documentation only. Private development history, personal learning records/recordings, credentials, private-only source media and optional model weights are not distributed. Third-party licences are separate; no blanket re-licensing is asserted.
+IELTS feedback is practice guidance, not an official assessment or a guaranteed band score. Voice output and source licensing notices are included in the distribution. This public repository supplies the trial distribution and documentation only, not personal learning records, recordings, credentials, private-only audio or model weights. Third-party licences remain independent; no blanket re-licensing is asserted.
 
 ## Verify download and rollback
 
-File: `SpeakUp-Setup-v27-Windows.exe`  
-Size: **94,554,624 bytes**  
-SHA-256: `9FA62ED73D75D441BE075CE227E837438AAF96D7A30D879C683A762A39602A8B`
+File: `SpeakUp-Setup-v29-Windows.exe`  
+Size: **95,541,760 bytes**  
+SHA-256: `C1315C2AA14FE5DE1B9D8814C340141E11B1860787FEF0435BDF0CCDF60E59AD`
 
-In PowerShell: `Get-FileHash .\SpeakUp-Setup-v27-Windows.exe -Algorithm SHA256`
+In PowerShell: `Get-FileHash .\SpeakUp-Setup-v29-Windows.exe -Algorithm SHA256`
 
-[Previous Windows v26 release](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v26) remains available for rollback. The local installer supports reverting an installed previous version without deleting learning records.
+[Previous v27 release](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v27) and [v26 release](https://github.com/Jeffrey-mao/SpeakUp-Windows/releases/tag/v26) remain available. The installer-supported rollback restores the prior installed payload and preserved records; arbitrary manual downgrades or every machine configuration are not guaranteed.
